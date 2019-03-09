@@ -11,7 +11,22 @@ JSON (objects) | yes | no |
 MS Excel | yes | no |
 Zipped CSV | yes | no |
 
-## Filters
+## Dataset properties
+
+libhxl-python | libhxl-js | Notes
+-- | -- | --
+columns | columns | 
+columns\_hash | -- |
+data\_hash | -- |
+display_tags | displayTags |
+has\_headers | -- |
+headers | headers |
+rows | rows | 
+tags | tags |
+values | -- | c.f. _getRawData()_ method for libhxl-js
+
+
+## Dataset methods
 
 libhxl-python | libhxl-js | Notes
 -- | -- | --
@@ -24,13 +39,22 @@ count() | count() |
 dedup() | -- |
 explode() | -- |
 fill\_data() | -- |
+-- | getRawData() | See _values_ property for libhxl-python
+-- | getMatchingColumns() |
+max() | getMax() |
+min() | getMin() |
+get\_value\_set() | getValues() |
+-- | hasColumn() |
 -- | index() |
+-- | isNumbery() |
 jsonpath() | -- |
 merge\_data() | -- |
+recipe() | -- |
 rename\_columns() | rename() |
 replace\_data() | -- |
 replace\_data\_map() | -- |
 sort() | -- |
+validate() | -- | libhxl-js has no validation support
 with\_columns() | withColumns() |
 with\_rows() | withRows() |
 without\_columns() | withoutColumns() |
