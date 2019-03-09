@@ -2,14 +2,14 @@
 
 Also note that, due to browser-security policies, libhxl-js cannot directly read a dataset from a _different domain_ unless it includes an HTTP [CORS header](https://en.wikipedia.org/wiki/Cross-origin_resource_sharing). As a work-around, the library can read datasets through the [HXL Proxy](https://proxy.hxlstandard.org), which will add CORS headers and also supports more input formats.
 
-libhxl-python | libhxl-js
--- | --
-CSV | yes
-Google Sheets | 
-JSON (lists) |
-JSON (objects) |
-MS Excel | no
-Zipped CSV | no
+Format | libhxl-python | libhxl-js | Notes
+-- | -- | -- | --
+CSV | yes | yes |
+Google Sheets | yes | no |
+JSON (lists) | yes | yes |
+JSON (objects) | yes | no |
+MS Excel | yes | no |
+Zipped CSV | yes | no |
 
 ## Filters
 
